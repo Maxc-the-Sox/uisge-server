@@ -19,5 +19,5 @@ COPY uisge.pck .
 ENV PORT=8070
 EXPOSE 8070
 
-# Partie mit zwei menschlichen Brennereien (freie Plätze bleiben ohne Spieler), KI-Mitbewerber wie im Solo
-CMD ["sh", "-c", "exec /opt/godot --headless --main-pack /srv/uisge.pck -- --server --players=2 --novisual"]
+# Lobby (Gästebuch, Startplätze reihum), danach die Partie mit bis zu vier Brennereien und KI-Mitbewerbern
+CMD ["sh", "-c", "exec /opt/godot --headless --main-pack /srv/uisge.pck -- --server --lobby --novisual"]
